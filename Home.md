@@ -5,7 +5,7 @@ Welcome to the SimpleLogistics wiki!
 ## Looking for translators!
 
 
-NEW DEPENDANCIES (2.0.3.1+)
+NEW DEPENDENCIES (2.0.3.1+)
 ToolbarController & ClickThroughBlocker
 
  
