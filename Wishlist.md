@@ -23,9 +23,8 @@
 ***
 ### Point-2-Point
 * allows selection of not only what resource, but also from/to which vessel
-***
-
-### Incorporate visual indication of what and where
+* Incorporate visual indication of what and where
+* cleverbobcatResources has some real cool code for drawing a line (or highlighting an area) showing resource transfers.
 ***
 
 ### Update GUI
