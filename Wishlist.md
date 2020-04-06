@@ -1,4 +1,4 @@
-# SimpleConstruction
+# SimpleLogistics!
 
 ## Future
 
@@ -15,8 +15,8 @@
 ### game settings
 * max land speed to allow network access
 * range (1m to 2500m)
-* Vessel.Situations.PRELAUNCH
-* Vessel.Situations.SPLASHED
+* [x] Vessel.Situations.PRELAUNCH
+* [x] Vessel.Situations.SPLASHED
 ***
 ### difficulty settings
 * 2500m - 1500m - 1000m - 500m - 200m
